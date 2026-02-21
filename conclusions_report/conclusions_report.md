@@ -175,11 +175,11 @@ All weather effects are **minimal** (<1 pp), suggesting Jerusalem's new infrastr
 ### The Evidence
 | Treatment | Haifa Effect | National ATE |
 |-----------|-------------:|-------------:|
-| Bad Weather | **+7.71 pp** | +1.21 pp |
+| Bad Weather | **+7.01 pp** | +1.21 pp |
 | High Wind | -0.21 pp | +0.57 pp |
 | High Precip | -0.52 pp | +1.29 pp |
 
-Haifa stations show **6x stronger** bad weather effect than national average.
+Haifa stations show **5.8x stronger** bad weather effect than national average.
 
 ### ⚠️ But Rain Decreases Delays:
 Interestingly, precipitation has a **negative effect** (-0.52 pp) at Haifa stations - the opposite of bad weather codes. This suggests it's not rain itself, but **severe weather events** (snow, storms) that cause problems.
@@ -248,9 +248,9 @@ This suggests **scheduling or dispatch problems**, not weather effects.
 ### The Evidence:
 | Treatment | Peripheral Effect | Rest of Network | Contradiction |
 |-----------|------------------:|----------------:|:-------------:|
-| High Temp | +1.67 pp | +0.32 pp | Stronger |
-| High Precip | **-1.15 pp** | +0.36 pp | ❌ **OPPOSITE!** |
-| High Wind | **-1.69 pp** | +0.02 pp | ❌ **OPPOSITE!** |
+| High Temp | +0.85 pp | +0.32 pp | Stronger |
+| High Precip | **-0.25 pp** | +0.36 pp | ❌ **OPPOSITE!** |
+| High Wind | **-1.49 pp** | +0.02 pp | ❌ **OPPOSITE!** |
 
 ### Interpretation:
 Peripheral stations (Nahariya, Akko, Karmiel, Sderot, Ofakim, etc.) show:

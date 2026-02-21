@@ -1,0 +1,110 @@
+
+================================================================================
+CAUSAL FOREST ANALYSIS - SUMMARY STATISTICS
+================================================================================
+Run Date: 2026-02-02 16:24:36
+
+DATA SUMMARY
+------------
+- Total observations: 7350
+- Years covered: 2015 - 2025
+- Stations: 66
+- Mean delay percentage: 7.14%
+
+TREATMENT DEFINITION
+--------------------
+- Variable: temp_mean
+- Threshold: 21.64°C (median)
+- Treatment rate: 50.0%
+
+AVERAGE TREATMENT EFFECT (ATE)
+------------------------------
+- ATE: -1.1171
+- Interpretation: High temperature (> 21.6°C) decreases 
+  delay percentage by 1.12 percentage points on average.
+
+CATE DISTRIBUTION
+-----------------
+- Mean: -1.1171
+- Std: 3.1516
+- Min: -18.2152
+- 25%: -2.6173
+- Median: -1.2271
+- 75%: 0.2342
+- Max: 37.7480
+
+SUBPOPULATION EFFECTS
+---------------------
+
+By Region:
+        CATE_mean  CATE_std  count  avg_delay_pct
+region                                           
+South     -0.6569    2.0448    812         6.0818
+Center    -1.3045    3.6283   4400         7.4037
+North     -0.9062    2.2964   2138         7.0056
+
+By Season:
+        CATE_mean  CATE_std  count  avg_delay_pct
+season                                           
+Autumn    -0.3666    2.3124   1887         7.9305
+Spring    -1.7360    2.1434   1721         6.4087
+Summer    -1.2869    4.5368   1877         7.2099
+Winter    -1.1344    2.8003   1865         6.9519
+
+By Year:
+       CATE_mean  CATE_std  count  avg_delay_pct
+shana                                           
+2015     -0.8221    3.2999    623         5.9177
+2016     -0.9514    3.3512    650         5.5884
+2017     -0.9939    3.1718    712         6.4123
+2018     -1.2663    2.7886    756        10.3366
+2019     -1.1485    3.0367    799        12.1986
+2020     -1.3396    3.1022    647         5.3413
+2021     -1.6074    3.1262    450         3.5156
+2022     -0.3944    2.5279    334         9.9708
+2023     -1.2666    2.7736    794         6.8741
+2024     -1.0603    3.3873    783         4.3839
+2025     -1.1714    3.5869    802         7.2170
+
+TOP 10 STATIONS - DELAYS INCREASE WITH HIGH TEMP:
+                         CATE_mean  CATE_std  count  avg_delay_pct  region
+station_name_en                                                           
+Yavne West                  2.7084    3.1972    118         6.2591  Center
+Tel Aviv University         2.0186    3.0935    118         7.8314  Center
+Yokneam-Kfar Yehoshua       1.9668    2.8616     97        11.7299   North
+Modiin Central              1.9624    4.6618    118         3.8666  Center
+Beit Shemesh                1.5073    3.7459    118        14.6609  Center
+Beit Shean                  1.0332    2.9159     97         8.1758   North
+Rosh HaAyin North           0.6973    5.4797    115         5.5337  Center
+Netivot                     0.4486    2.2612    117         5.6108   South
+Dimona                      0.1554    1.6749    117         7.1212   South
+Jerusalem Yitzhak Navon     0.1334    0.6555     74         1.9652  Center
+
+TOP 10 STATIONS - DELAYS DECREASE WITH HIGH TEMP:
+                    CATE_mean  CATE_std  count  avg_delay_pct  region
+station_name_en                                                      
+Netanya Sapir         -7.5395    2.2531     96        12.5245  Center
+Sderot                -4.8402    4.2582    114         8.2562  Center
+Beit Yehoshua         -3.8145    2.2211    118         8.8348  Center
+Yavne East            -3.6384    3.3667    115        11.2324  Center
+Ashkelon              -3.0560    3.2661    118         7.1259  Center
+Beer Yaakov           -2.9859    2.1302    118         8.1424  Center
+Rehovot               -2.9492    5.1514    118         9.4509  Center
+Ben Gurion Airport    -2.2967    1.7947    108         8.8275  Center
+Raanana South         -2.2963    3.8201     68         6.4762  Center
+Bnei Brak             -2.1839    1.5928    115         5.2248  Center
+
+FEATURE IMPORTANCES FOR HETEROGENEITY
+-------------------------------------
+          feature  importance
+    windspeed_max    0.392340
+precipitation_sum    0.162929
+           hodesh    0.102553
+  station_encoded    0.101937
+         latitude    0.086127
+ weathercode_mode    0.073215
+        longitude    0.048146
+   season_encoded    0.028120
+   region_encoded    0.004633
+
+================================================================================

@@ -1,0 +1,405 @@
+
+================================================================================
+STATION GROUP ANALYSIS REPORT
+================================================================================
+Run Date: 2026-02-02 17:13:03
+
+This analysis examines train delay and early departure patterns for specific
+station groups in the Israeli railway network.
+
+STATION GROUPS ANALYZED
+=======================
+
+======================================================================
+KIRYAT HAIM
+======================================================================
+Description: Single station with extremely high early departure rate (63%)
+Stations: Kiryat Haim
+
+PERFORMANCE METRICS
+-------------------
+- Mean Delay %: 4.08%
+- Mean Early Departure %: 63.28%
+- Mean On-Time %: 32.64%
+
+WEATHER CORRELATIONS
+--------------------
+- Temperature vs Delay: 0.215
+- Temperature vs Early Departure: 0.027
+- Precipitation vs Delay: -0.041
+- Precipitation vs Early Departure: -0.060
+
+WEATHER TREATMENT EFFECTS
+-------------------------
+Effect on DELAYS:
+- High Temperature: 1.739 pp
+- High Precipitation: -0.977 pp
+- High Wind: -0.870 pp
+- Bad Weather: -2.784 pp
+
+Effect on EARLY DEPARTURES:
+- High Temperature: 2.657 pp
+- High Precipitation: -3.219 pp
+- High Wind: -24.171 pp
+- Bad Weather: 12.012 pp
+
+SEASONAL PATTERNS (Delay %)
+---------------------------
+- Autumn: 5.06%
+- Spring: 3.16%
+- Summer: 4.94%
+- Winter: 3.14%
+
+STATION BREAKDOWN
+-----------------
+- Kiryat Haim: Delay=4.1%, Early=63.3%
+
+======================================================================
+VALLEY ROUTE
+======================================================================
+Description: Eastern route from Haifa area to Beit Shean through the valley
+Stations: Beit Shean, Binyamina, Hadera West, Haifa Hof HaCarmel, Kfar Baruch, Yokneam-Kfar Yehoshua, Afula, Atlit, Caesarea-Pardes Hanna
+
+PERFORMANCE METRICS
+-------------------
+- Mean Delay %: 8.49%
+- Mean Early Departure %: 6.71%
+- Mean On-Time %: 84.80%
+
+WEATHER CORRELATIONS
+--------------------
+- Temperature vs Delay: 0.106
+- Temperature vs Early Departure: -0.020
+- Precipitation vs Delay: 0.035
+- Precipitation vs Early Departure: -0.016
+
+WEATHER TREATMENT EFFECTS
+-------------------------
+Effect on DELAYS:
+- High Temperature: 1.607 pp
+- High Precipitation: -1.170 pp
+- High Wind: -0.827 pp
+- Bad Weather: -0.172 pp
+
+Effect on EARLY DEPARTURES:
+- High Temperature: -0.072 pp
+- High Precipitation: -0.839 pp
+- High Wind: 4.369 pp
+- Bad Weather: -2.031 pp
+
+SEASONAL PATTERNS (Delay %)
+---------------------------
+- Autumn: 9.24%
+- Spring: 7.43%
+- Summer: 9.67%
+- Winter: 7.53%
+
+STATION BREAKDOWN
+-----------------
+- Afula: Delay=6.5%, Early=2.4%
+- Atlit: Delay=5.2%, Early=4.5%
+- Beit Shean: Delay=8.2%, Early=0.2%
+- Binyamina: Delay=9.3%, Early=4.5%
+- Caesarea-Pardes Hanna: Delay=9.7%, Early=27.3%
+- Hadera West: Delay=11.0%, Early=8.1%
+- Haifa Hof HaCarmel: Delay=6.7%, Early=5.4%
+- Kfar Baruch: Delay=8.2%, Early=1.8%
+- Yokneam-Kfar Yehoshua: Delay=11.7%, Early=2.7%
+
+======================================================================
+TEL AVIV STATIONS
+======================================================================
+Description: Major Tel Aviv metropolitan stations
+Stations: Tel Aviv HaShalom, Tel Aviv University, Tel Aviv HaHagana, Tel Aviv Savidor Central
+
+PERFORMANCE METRICS
+-------------------
+- Mean Delay %: 8.64%
+- Mean Early Departure %: 4.77%
+- Mean On-Time %: 86.59%
+
+WEATHER CORRELATIONS
+--------------------
+- Temperature vs Delay: 0.025
+- Temperature vs Early Departure: -0.040
+- Precipitation vs Delay: 0.207
+- Precipitation vs Early Departure: -0.061
+
+WEATHER TREATMENT EFFECTS
+-------------------------
+Effect on DELAYS:
+- High Temperature: 0.420 pp
+- High Precipitation: 0.458 pp
+- High Wind: 1.278 pp
+- Bad Weather: 2.008 pp
+
+Effect on EARLY DEPARTURES:
+- High Temperature: -0.025 pp
+- High Precipitation: 0.315 pp
+- High Wind: 1.070 pp
+- Bad Weather: -3.072 pp
+
+SEASONAL PATTERNS (Delay %)
+---------------------------
+- Autumn: 9.73%
+- Spring: 7.68%
+- Summer: 8.43%
+- Winter: 8.64%
+
+STATION BREAKDOWN
+-----------------
+- Tel Aviv HaHagana: Delay=9.4%, Early=5.1%
+- Tel Aviv HaShalom: Delay=9.0%, Early=3.8%
+- Tel Aviv Savidor Central: Delay=8.3%, Early=3.4%
+- Tel Aviv University: Delay=7.8%, Early=6.7%
+
+======================================================================
+HAIFA STATIONS
+======================================================================
+Description: Haifa metropolitan area stations
+Stations: Haifa Bat Galim, Haifa Hof HaCarmel, Hutzot HaMifratz, Haifa Center HaShmona, Merkavit HaMifratz, Kiryat Haim, Kiryat Motzkin
+
+PERFORMANCE METRICS
+-------------------
+- Mean Delay %: 5.89%
+- Mean Early Departure %: 20.74%
+- Mean On-Time %: 73.37%
+
+WEATHER CORRELATIONS
+--------------------
+- Temperature vs Delay: 0.114
+- Temperature vs Early Departure: -0.006
+- Precipitation vs Delay: 0.041
+- Precipitation vs Early Departure: -0.077
+
+WEATHER TREATMENT EFFECTS
+-------------------------
+Effect on DELAYS:
+- High Temperature: 1.286 pp
+- High Precipitation: -0.517 pp
+- High Wind: -0.213 pp
+- Bad Weather: -1.675 pp
+
+Effect on EARLY DEPARTURES:
+- High Temperature: 1.521 pp
+- High Precipitation: -2.860 pp
+- High Wind: -13.172 pp
+- Bad Weather: 7.006 pp
+
+SEASONAL PATTERNS (Delay %)
+---------------------------
+- Autumn: 6.89%
+- Spring: 4.89%
+- Summer: 6.48%
+- Winter: 5.19%
+
+STATION BREAKDOWN
+-----------------
+- Haifa Bat Galim: Delay=6.0%, Early=6.6%
+- Haifa Center HaShmona: Delay=8.1%, Early=6.0%
+- Haifa Hof HaCarmel: Delay=6.7%, Early=5.4%
+- Hutzot HaMifratz: Delay=5.0%, Early=26.8%
+- Kiryat Haim: Delay=4.1%, Early=63.3%
+- Kiryat Motzkin: Delay=6.2%, Early=31.7%
+- Merkavit HaMifratz: Delay=5.5%, Early=13.2%
+
+======================================================================
+BEER SHEVA STATIONS
+======================================================================
+Description: Southern Beer Sheva area stations
+Stations: Beer Sheva North, Dimona, Lehavim-Rahat
+
+PERFORMANCE METRICS
+-------------------
+- Mean Delay %: 6.11%
+- Mean Early Departure %: 3.11%
+- Mean On-Time %: 90.78%
+
+WEATHER CORRELATIONS
+--------------------
+- Temperature vs Delay: -0.025
+- Temperature vs Early Departure: 0.020
+- Precipitation vs Delay: 0.014
+- Precipitation vs Early Departure: 0.041
+
+WEATHER TREATMENT EFFECTS
+-------------------------
+Effect on DELAYS:
+- High Temperature: 0.022 pp
+- High Precipitation: -0.130 pp
+- High Wind: 1.113 pp
+- Bad Weather: 0.669 pp
+
+Effect on EARLY DEPARTURES:
+- High Temperature: 0.416 pp
+- High Precipitation: 1.853 pp
+- High Wind: -2.304 pp
+- Bad Weather: 1.756 pp
+
+SEASONAL PATTERNS (Delay %)
+---------------------------
+- Autumn: 6.82%
+- Spring: 5.88%
+- Summer: 5.70%
+- Winter: 6.03%
+
+STATION BREAKDOWN
+-----------------
+- Beer Sheva North: Delay=5.3%, Early=3.1%
+- Dimona: Delay=7.1%, Early=0.3%
+- Lehavim-Rahat: Delay=5.9%, Early=5.9%
+
+======================================================================
+AIRPORT STATION
+======================================================================
+Description: International airport station
+Stations: Ben Gurion Airport
+
+PERFORMANCE METRICS
+-------------------
+- Mean Delay %: 8.83%
+- Mean Early Departure %: 4.66%
+- Mean On-Time %: 86.52%
+
+WEATHER CORRELATIONS
+--------------------
+- Temperature vs Delay: 0.160
+- Temperature vs Early Departure: -0.015
+- Precipitation vs Delay: 0.006
+- Precipitation vs Early Departure: -0.053
+
+WEATHER TREATMENT EFFECTS
+-------------------------
+Effect on DELAYS:
+- High Temperature: 1.904 pp
+- High Precipitation: -0.459 pp
+- High Wind: -1.793 pp
+- Bad Weather: 1.848 pp
+
+Effect on EARLY DEPARTURES:
+- High Temperature: 0.240 pp
+- High Precipitation: -0.462 pp
+- High Wind: -2.757 pp
+- Bad Weather: 0.684 pp
+
+SEASONAL PATTERNS (Delay %)
+---------------------------
+- Autumn: 10.45%
+- Spring: 7.98%
+- Summer: 9.04%
+- Winter: 7.84%
+
+STATION BREAKDOWN
+-----------------
+- Ben Gurion Airport: Delay=8.8%, Early=4.7%
+
+======================================================================
+JERUSALEM STATIONS
+======================================================================
+Description: Jerusalem area stations
+Stations: Jerusalem Yitzhak Navon
+
+PERFORMANCE METRICS
+-------------------
+- Mean Delay %: 1.97%
+- Mean Early Departure %: 0.96%
+- Mean On-Time %: 97.07%
+
+WEATHER CORRELATIONS
+--------------------
+- Temperature vs Delay: 0.162
+- Temperature vs Early Departure: 0.081
+- Precipitation vs Delay: -0.109
+- Precipitation vs Early Departure: -0.091
+
+WEATHER TREATMENT EFFECTS
+-------------------------
+Effect on DELAYS:
+- High Temperature: 0.284 pp
+- High Precipitation: -0.385 pp
+- High Wind: -0.578 pp
+- Bad Weather: -0.185 pp
+
+Effect on EARLY DEPARTURES:
+- High Temperature: -0.188 pp
+- High Precipitation: 0.068 pp
+- High Wind: -0.288 pp
+- Bad Weather: -0.253 pp
+
+SEASONAL PATTERNS (Delay %)
+---------------------------
+- Autumn: 2.00%
+- Spring: 1.99%
+- Summer: 2.04%
+- Winter: 1.84%
+
+STATION BREAKDOWN
+-----------------
+- Jerusalem Yitzhak Navon: Delay=2.0%, Early=1.0%
+
+======================================================================
+PERIPHERY STATIONS
+======================================================================
+Description: Stations in peripheral/remote areas
+Stations: Ofakim, Ahihud, Ashkelon, Beit Shemesh, Karmiel, Nahariya, Netivot, Akko, Kiryat Gat, Sderot
+
+PERFORMANCE METRICS
+-------------------
+- Mean Delay %: 7.23%
+- Mean Early Departure %: 4.69%
+- Mean On-Time %: 88.07%
+
+WEATHER CORRELATIONS
+--------------------
+- Temperature vs Delay: 0.065
+- Temperature vs Early Departure: -0.002
+- Precipitation vs Delay: 0.021
+- Precipitation vs Early Departure: -0.038
+
+WEATHER TREATMENT EFFECTS
+-------------------------
+Effect on DELAYS:
+- High Temperature: 0.851 pp
+- High Precipitation: -0.246 pp
+- High Wind: -1.487 pp
+- Bad Weather: -0.049 pp
+
+Effect on EARLY DEPARTURES:
+- High Temperature: 0.414 pp
+- High Precipitation: -0.400 pp
+- High Wind: 0.205 pp
+- Bad Weather: 0.942 pp
+
+SEASONAL PATTERNS (Delay %)
+---------------------------
+- Autumn: 7.87%
+- Spring: 6.41%
+- Summer: 7.58%
+- Winter: 7.01%
+
+STATION BREAKDOWN
+-----------------
+- Ahihud: Delay=5.4%, Early=13.2%
+- Akko: Delay=5.8%, Early=4.7%
+- Ashkelon: Delay=7.1%, Early=1.8%
+- Beit Shemesh: Delay=14.7%, Early=1.1%
+- Karmiel: Delay=5.4%, Early=0.1%
+- Kiryat Gat: Delay=7.8%, Early=6.5%
+- Nahariya: Delay=6.2%, Early=0.1%
+- Netivot: Delay=5.6%, Early=4.8%
+- Ofakim: Delay=4.8%, Early=4.3%
+- Sderot: Delay=8.3%, Early=11.7%
+
+================================================================================
+KEY INSIGHTS
+================================================================================
+
+HIGHEST DELAY RATES:
+1. Airport Station: 8.8%
+2. Tel Aviv Stations: 8.6%
+3. Valley Route: 8.5%
+
+HIGHEST EARLY DEPARTURE RATES:
+1. Kiryat Haim: 63.3%
+2. Haifa Stations: 20.7%
+3. Valley Route: 6.7%

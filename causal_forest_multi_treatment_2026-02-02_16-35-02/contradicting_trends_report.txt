@@ -1,0 +1,114 @@
+
+================================================================================
+MULTI-TREATMENT CAUSAL FOREST ANALYSIS - CONTRADICTING TRENDS REPORT
+================================================================================
+Run Date: 2026-02-02 16:35:37
+Data: /data/home/tomer.ri/236003Project/train_station_weather_combined.csv
+
+SUMMARY OF ALL TREATMENTS
+=========================
+
+
+----------------------------------------------------------------------
+TREATMENT: High Temperature (> median)
+----------------------------------------------------------------------
+Variable: temp_mean
+Threshold: 21.64
+Treatment Rate: 50.0%
+Hypothesis: High temperature causes more delays (heat affects infrastructure)
+
+RESULTS:
+- ATE: -0.4574
+- Interpretation: CONTRADICTS hypothesis
+  (Treatment decreases delays by 0.46 percentage points on average)
+
+CONTRADICTING SUBPOPULATIONS:
+- Contradicting Stations: 24
+  Top 5: Ahihud, Akko, Atlit, Bat Yam Komemiyut, Bat Yam Yoseftal
+- Contradicting Regions: []
+- Contradicting Seasons: ['Autumn']
+
+----------------------------------------------------------------------
+TREATMENT: High Precipitation (> median of rainy days)
+----------------------------------------------------------------------
+Variable: precipitation_sum
+Threshold: 17.10
+Treatment Rate: 47.4%
+Hypothesis: Rain causes more delays (wet tracks, reduced visibility)
+
+RESULTS:
+- ATE: 1.2947
+- Interpretation: CONFIRMS hypothesis
+  (Treatment increases delays by 1.29 percentage points on average)
+
+CONTRADICTING SUBPOPULATIONS:
+- Contradicting Stations: 5
+  Top 5: Afula, Beit Shemesh, Kfar Baruch, Rishonim, Yokneam-Kfar Yehoshua
+- Contradicting Regions: []
+- Contradicting Seasons: []
+
+----------------------------------------------------------------------
+TREATMENT: High Wind Speed (> 75th percentile)
+----------------------------------------------------------------------
+Variable: windspeed_max
+Threshold: 32.00
+Treatment Rate: 24.7%
+Hypothesis: High wind causes more delays (safety concerns)
+
+RESULTS:
+- ATE: 0.5653
+- Interpretation: CONFIRMS hypothesis
+  (Treatment increases delays by 0.57 percentage points on average)
+
+CONTRADICTING SUBPOPULATIONS:
+- Contradicting Stations: 27
+  Top 5: Afula, Ahihud, Akko, Atlit, Beer Yaakov
+- Contradicting Regions: ['North']
+- Contradicting Seasons: []
+
+----------------------------------------------------------------------
+TREATMENT: Bad Weather Conditions (rain/snow codes)
+----------------------------------------------------------------------
+Variable: weathercode_mode
+Threshold: 3.00
+Treatment Rate: 76.4%
+Hypothesis: Adverse weather causes more delays
+
+RESULTS:
+- ATE: 1.2077
+- Interpretation: CONFIRMS hypothesis
+  (Treatment increases delays by 1.21 percentage points on average)
+
+CONTRADICTING SUBPOPULATIONS:
+- Contradicting Stations: 13
+  Top 5: Afula, Beit Shean, Beit Shemesh, Hod HaSharon Sokolov, Hutzot HaMifratz
+- Contradicting Regions: []
+- Contradicting Seasons: []
+
+================================================================================
+KEY INSIGHTS - CONTRADICTING TRENDS
+================================================================================
+
+TOP 20 STRONGEST CONTRADICTIONS (Station effects opposite to average):
+
+         treatment                   station       ate      cate  contradiction_strength
+         high_temp              Beit Shemesh -0.457355  9.944815               10.402169
+         high_temp     Yokneam-Kfar Yehoshua -0.457355  6.055254                6.512608
+         high_temp Rishon LeZion Moshe Dayan -0.457355  4.755402                5.212757
+       bad_weather              Beit Shemesh  1.207732 -2.866490                4.074223
+         high_temp             Raanana South -0.457355  3.350547                3.807901
+high_precipitation               Kfar Baruch  1.294671 -1.977282                3.271953
+         high_temp              Raanana West -0.457355  2.769994                3.227349
+         high_temp             Holon Wolfson -0.457355  2.731166                3.188521
+       bad_weather               Kiryat Haim  1.207732 -1.894992                3.102725
+         high_temp            Holon Junction -0.457355  2.588466                3.045821
+         high_temp                Yavne West -0.457355  2.297718                2.755072
+         high_temp         Bat Yam Komemiyut -0.457355  2.233299                2.690654
+       bad_weather            Kiryat Motzkin  1.207732 -1.398140                2.605872
+         high_temp                 Bnei Brak -0.457355  1.981828                2.439183
+high_precipitation              Beit Shemesh  1.294671 -1.116098                2.410769
+         high_temp          Bat Yam Yoseftal -0.457355  1.899811                2.357166
+       bad_weather                     Afula  1.207732 -1.124703                2.332435
+         high_temp                  Rishonim -0.457355  1.743634                2.200988
+       bad_weather                  Rishonim  1.207732 -0.968953                2.176685
+         high_temp      Hod HaSharon Sokolov -0.457355  1.676553                2.133907

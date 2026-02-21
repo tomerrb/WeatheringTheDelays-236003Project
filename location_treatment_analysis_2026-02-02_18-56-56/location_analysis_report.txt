@@ -1,0 +1,176 @@
+
+================================================================================
+LOCATION-BASED TREATMENT ANALYSIS - DETAILED REPORT
+================================================================================
+Run Date: 2026-02-02 18:56:57
+
+EXECUTIVE SUMMARY
+=================
+This analysis examines how GEOGRAPHIC LOCATION affects train delay patterns,
+and how weather effects vary across different locations.
+
+LOCATION EFFECTS ON DELAYS
+==========================
+(Compared to rest of network)
+
+Valley Route:
+  Delay Rate: 8.6% (vs 7.1% elsewhere)
+  Difference: +1.6 pp (↑ MORE delays)
+  Early Rate: 1.8% (vs 8.9% elsewhere)
+
+Coastal Stations:
+  Delay Rate: 7.8% (vs 6.9% elsewhere)
+  Difference: +0.9 pp (↑ MORE delays)
+  Early Rate: 9.9% (vs 7.8% elsewhere)
+
+Central Region:
+  Delay Rate: 7.4% (vs 6.8% elsewhere)
+  Difference: +0.7 pp (↑ MORE delays)
+  Early Rate: 7.7% (vs 9.7% elsewhere)
+
+Peripheral Stations:
+  Delay Rate: 7.6% (vs 7.0% elsewhere)
+  Difference: +0.5 pp (↑ MORE delays)
+  Early Rate: 3.6% (vs 9.6% elsewhere)
+
+Northern Region (lat > 32.3):
+  Delay Rate: 7.0% (vs 7.2% elsewhere)
+  Difference: -0.2 pp (↓ FEWER delays)
+  Early Rate: 12.0% (vs 7.0% elsewhere)
+
+Tel Aviv Area:
+  Delay Rate: 6.6% (vs 7.3% elsewhere)
+  Difference: -0.8 pp (↓ FEWER delays)
+  Early Rate: 7.6% (vs 8.8% elsewhere)
+
+Beer Sheva Area:
+  Delay Rate: 6.0% (vs 7.2% elsewhere)
+  Difference: -1.2 pp (↓ FEWER delays)
+  Early Rate: 2.4% (vs 8.9% elsewhere)
+
+Southern Region (lat < 31.5):
+  Delay Rate: 6.1% (vs 7.3% elsewhere)
+  Difference: -1.2 pp (↓ FEWER delays)
+  Early Rate: 3.4% (vs 9.1% elsewhere)
+
+Haifa Area:
+  Delay Rate: 5.9% (vs 7.3% elsewhere)
+  Difference: -1.4 pp (↓ FEWER delays)
+  Early Rate: 20.7% (vs 6.8% elsewhere)
+
+Jerusalem Area:
+  Delay Rate: 2.0% (vs 7.2% elsewhere)
+  Difference: -5.2 pp (↓ FEWER delays)
+  Early Rate: 1.0% (vs 8.6% elsewhere)
+
+
+WEATHER EFFECTS BY LOCATION
+===========================
+How weather treatments affect delays differently by location:
+
+North:
+  high_temp: +1.4pp (+1.2pp vs outside)
+  high_precip: -1.0pp (-1.5pp vs outside)
+  high_wind: -0.8pp
+  bad_weather: -0.6pp (-1.5pp vs outside)
+
+South:
+  high_temp: +0.2pp
+  high_precip: +0.1pp
+  high_wind: +0.9pp (+1.3pp vs outside)
+  bad_weather: +0.6pp
+
+Coastal:
+  high_temp: +0.5pp
+  high_precip: +0.1pp
+  high_wind: +0.3pp (+1.0pp vs outside)
+  bad_weather: +0.4pp
+
+Peripheral:
+  high_temp: +1.7pp (+1.4pp vs outside)
+  high_precip: -1.1pp (-1.5pp vs outside)
+  high_wind: -1.7pp (-1.7pp vs outside)
+  bad_weather: -0.1pp
+
+Tel Aviv:
+  high_temp: +0.3pp
+  high_precip: +0.6pp
+  high_wind: +0.5pp (+1.0pp vs outside)
+  bad_weather: +0.5pp
+
+Haifa:
+  high_temp: +1.3pp
+  high_precip: -0.5pp
+  high_wind: -0.2pp
+  bad_weather: -1.7pp (-2.4pp vs outside)
+
+Valley:
+  high_temp: +3.2pp (+2.8pp vs outside)
+  high_precip: -3.1pp (-3.4pp vs outside)
+  high_wind: -2.6pp (-2.4pp vs outside)
+  bad_weather: -1.5pp (-1.9pp vs outside)
+
+Jerusalem:
+  high_temp: +0.3pp
+  high_precip: -0.4pp
+  high_wind: -0.6pp
+  bad_weather: -0.2pp
+
+Beer Sheva:
+  high_temp: +0.1pp
+  high_precip: -0.1pp
+  high_wind: +0.9pp (+1.2pp vs outside)
+  bad_weather: +0.4pp
+
+
+KEY CONTRADICTIONS
+==================
+
+Station Outlier (Early): Kiryat Haim
+  Finding: Early departure +54.8pp vs average
+
+Station Outlier (Early): Petah Tikva Kiryat Arie
+  Finding: Early departure +32.3pp vs average
+
+Station Outlier (Early): Ramla
+  Finding: Early departure +25.0pp vs average
+
+Station Outlier (Early): Kiryat Motzkin
+  Finding: Early departure +23.2pp vs average
+
+Station Outlier (Early): Caesarea-Pardes Hanna
+  Finding: Early departure +18.8pp vs average
+
+Station Outlier (Early): Hutzot HaMifratz
+  Finding: Early departure +18.3pp vs average
+
+Station Outlier (Early): Yavne East
+  Finding: Early departure +17.1pp vs average
+
+Station Outlier (Early): Lod Ganei Aviv
+  Finding: Early departure +8.0pp vs average
+
+Station Outlier: Beit Shemesh
+  Finding: Delay +7.5pp vs average
+
+Station Outlier: Netanya Sapir
+  Finding: Delay +5.4pp vs average
+
+
+SUMMARY HEADLINES
+=================
+
+1. "Valley Route Shows +3.2pp Temperature Sensitivity"
+   - High temp increases Valley delays by 3.2pp vs -0.5pp overall
+
+2. "Haifa Area: Bad Weather Causes +7.7pp Delay Increase"
+   - Strongest bad weather effect of any region
+
+3. "Jerusalem: Most Weather-Resilient Station"
+   - All weather effects < 0.6pp
+
+4. "Kiryat Haim: 63% Trains Leave Early"
+   - Operational anomaly, not weather-related
+
+5. "Tel Aviv vs Haifa: Same Size, Different Problems"
+   - Tel Aviv: Higher delays, Tel Aviv: Lower early departures

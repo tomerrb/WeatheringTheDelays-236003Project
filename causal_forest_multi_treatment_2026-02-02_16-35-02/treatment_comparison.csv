@@ -1,0 +1,5 @@
+treatment,description,hypothesis,threshold,treatment_rate,ate,cate_std,cate_min,cate_max
+high_temp,High Temperature (> median),High temperature causes more delays (heat affects infrastructure),21.63709677419355,50.0,-0.45735470339678236,3.3698995948854935,-10.051548578986514,23.966925972774234
+high_precipitation,High Precipitation (> median of rainy days),"Rain causes more delays (wet tracks, reduced visibility)",17.1,47.374149659863946,1.294670632157028,1.462384945087624,-4.220772365096528,12.96903887775109
+high_wind,High Wind Speed (> 75th percentile),High wind causes more delays (safety concerns),32.0,24.70748299319728,0.5652899386335649,1.2529548023941688,-2.377950484393332,4.756585770728932
+bad_weather,Bad Weather Conditions (rain/snow codes),Adverse weather causes more delays,3.0,76.44897959183673,1.2077324478036333,1.6935082188349366,-5.5351833221706,5.44185012501881

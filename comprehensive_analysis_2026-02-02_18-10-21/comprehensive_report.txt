@@ -1,0 +1,174 @@
+
+================================================================================
+COMPREHENSIVE STATION GROUP & TIME PERIOD ANALYSIS
+================================================================================
+Run Date: 2026-02-02 18:10:24
+
+STATION GROUPS (CORRECTED)
+==========================
+
+Kiryat Haim: Single station with extremely high early departure rate (63%)
+  Stations: Kiryat Haim
+
+Valley Route: Eastern Valley route from Haifa Junction to Beit Shean
+  Stations: Kfar Baruch, Afula, Beit Shean, Yokneam-Kfar Yehoshua
+
+Coastal Route North: Coastal route from Haifa south to Netanya area
+  Stations: Haifa Hof HaCarmel, Atlit, Binyamina, Caesarea-Pardes Hanna, Hadera West
+
+Tel Aviv Stations: Major Tel Aviv metropolitan stations
+  Stations: Tel Aviv Savidor Central, Tel Aviv HaShalom, Tel Aviv HaHagana, Tel Aviv University
+
+Haifa Stations: Haifa metropolitan area stations
+  Stations: Haifa Hof HaCarmel, Haifa Bat Galim, Haifa Center HaShmona, Kiryat Motzkin, Kiryat Haim, Hutzot HaMifratz, Merkavit HaMifratz
+
+Beer Sheva Stations: Southern Beer Sheva area stations
+  Stations: Beer Sheva Central, Beer Sheva North, Lehavim-Rahat, Dimona
+
+Airport Station: International airport station
+  Stations: Ben Gurion Airport
+
+Jerusalem Stations: Jerusalem area stations
+  Stations: Jerusalem Yitzhak Navon, Jerusalem Malha
+
+Periphery Stations: Stations in peripheral/remote areas
+  Stations: Nahariya, Akko, Karmiel, Ahihud, Netivot, Ofakim, Sderot, Ashkelon, Kiryat Gat, Beit Shemesh
+
+TIME PERIODS
+============
+
+Pre-COVID: Before COVID-19 pandemic (Jan 2015 - Feb 2020)
+
+COVID-19: COVID-19 lockdowns and restrictions (Mar 2020 - Jun 2021)
+
+Post-COVID: Return to normal operations (Jul 2021 - Sep 2023)
+
+Oct7 War Period: Oct 7 War period (Oct 2023 - present)
+
+STATION GROUP PERFORMANCE
+=========================
+
+Kiryat Haim:
+  Delay: 4.1%, Early: 63.3%, On-Time: 32.6%
+  Weather Effects on Delays:
+    High Temperature: +1.74 pp
+    High Precipitation: -0.98 pp
+    High Wind: -0.87 pp
+    Bad Weather: -2.78 pp
+
+Valley Route:
+  Delay: 8.6%, Early: 1.8%, On-Time: 89.6%
+  Weather Effects on Delays:
+    High Temperature: +3.20 pp
+    High Precipitation: -3.12 pp
+    High Wind: -2.56 pp
+    Bad Weather: -1.48 pp
+
+Coastal Route North:
+  Delay: 8.4%, Early: 10.0%, On-Time: 81.7%
+  Weather Effects on Delays:
+    High Temperature: +0.56 pp
+    High Precipitation: +0.11 pp
+    High Wind: -0.61 pp
+    Bad Weather: +0.25 pp
+
+Tel Aviv Stations:
+  Delay: 8.6%, Early: 4.8%, On-Time: 86.6%
+  Weather Effects on Delays:
+    High Temperature: +0.42 pp
+    High Precipitation: +0.46 pp
+    High Wind: +1.28 pp
+    Bad Weather: +2.01 pp
+
+Haifa Stations:
+  Delay: 5.9%, Early: 20.7%, On-Time: 73.4%
+  Weather Effects on Delays:
+    High Temperature: +1.29 pp
+    High Precipitation: -0.52 pp
+    High Wind: -0.21 pp
+    Bad Weather: -1.68 pp
+
+Beer Sheva Stations:
+  Delay: 6.0%, Early: 2.4%, On-Time: 91.6%
+  Weather Effects on Delays:
+    High Temperature: +0.12 pp
+    High Precipitation: -0.14 pp
+    High Wind: +0.93 pp
+    Bad Weather: +0.43 pp
+
+Airport Station:
+  Delay: 8.8%, Early: 4.7%, On-Time: 86.5%
+  Weather Effects on Delays:
+    High Temperature: +1.90 pp
+    High Precipitation: -0.46 pp
+    High Wind: -1.79 pp
+    Bad Weather: +1.85 pp
+
+Jerusalem Stations:
+  Delay: 2.0%, Early: 1.0%, On-Time: 97.1%
+  Weather Effects on Delays:
+    High Temperature: +0.28 pp
+    High Precipitation: -0.38 pp
+    High Wind: -0.58 pp
+    Bad Weather: -0.18 pp
+
+Periphery Stations:
+  Delay: 7.2%, Early: 4.7%, On-Time: 88.1%
+  Weather Effects on Delays:
+    High Temperature: +0.85 pp
+    High Precipitation: -0.25 pp
+    High Wind: -1.49 pp
+    Bad Weather: -0.05 pp
+
+TIME PERIOD PERFORMANCE
+=======================
+
+Pre-COVID (Before COVID-19 pandemic (Jan 2015 - Feb 2020)):
+  Observations: 3674
+  Delay: 8.5%, Early: 6.2%
+  Weather Effects on Delays:
+    High Temperature: +0.41 pp
+    High Precipitation: +0.19 pp
+    High Wind: +0.34 pp
+    Bad Weather: +1.59 pp
+
+COVID-19 (COVID-19 lockdowns and restrictions (Mar 2020 - Jun 2021)):
+  Observations: 896
+  Delay: 3.4%, Early: 5.9%
+  Weather Effects on Delays:
+    High Temperature: -0.06 pp
+    High Precipitation: +0.47 pp
+    High Wind: +0.25 pp
+    Bad Weather: +1.37 pp
+
+Post-COVID (Return to normal operations (Jul 2021 - Sep 2023)):
+  Observations: 1004
+  Delay: 8.3%, Early: 4.6%
+  Weather Effects on Delays:
+    High Temperature: +0.43 pp
+    High Precipitation: -0.25 pp
+    High Wind: -2.14 pp
+    Bad Weather: -0.58 pp
+
+Oct7 War Period (Oct 7 War period (Oct 2023 - present)):
+  Observations: 974
+  Delay: 4.4%, Early: 6.3%
+  Weather Effects on Delays:
+    High Temperature: +0.13 pp
+    High Precipitation: -0.08 pp
+    High Wind: -0.98 pp
+    Bad Weather: -0.80 pp
+
+================================================================================
+KEY FINDINGS
+================================================================================
+
+COVID-19 Impact: Delays changed by -5.05 pp compared to pre-COVID
+
+Oct 7 War Period: Delay rate 4.4%, Early departure 6.3%
+
+Valley Route (CORRECTED - 4 stations): Delay 8.6%
+  High Temperature effect: +3.20 pp
+  High Precipitation effect: -3.12 pp
+  High Wind effect: -2.56 pp
+  Bad Weather effect: -1.48 pp

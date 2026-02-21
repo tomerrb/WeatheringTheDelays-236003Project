@@ -1,0 +1,21 @@
+type,location,finding,magnitude
+Weather Contradiction,Peripheral,High precip effect: -1.15pp (overall: +0.07pp),1.2208632059805797
+Weather Contradiction,Valley,High precip effect: -3.12pp (overall: +0.07pp),3.1888622490917946
+Station Outlier,Beit Shemesh,Delay +7.5pp vs average,7.519080665888212
+Station Outlier,Hadera West,Delay +3.9pp vs average,3.8582140899018915
+Station Outlier,Jerusalem Yitzhak Navon,Delay -5.2pp vs average,5.17664694482638
+Station Outlier,Kfar Chabad,Delay +3.6pp vs average,3.579613023902108
+Station Outlier,Kiryat Haim,Delay -3.1pp vs average,3.0605299071103023
+Station Outlier,Modiin Central,Delay -3.3pp vs average,3.2752399336802536
+Station Outlier,Netanya Sapir,Delay +5.4pp vs average,5.382606450318689
+Station Outlier,Rishonim,Delay -4.4pp vs average,4.430982108489273
+Station Outlier,Yavne East,Delay +4.1pp vs average,4.090576643581602
+Station Outlier,Yokneam-Kfar Yehoshua,Delay +4.6pp vs average,4.5880669930085185
+Station Outlier (Early),Caesarea-Pardes Hanna,Early departure +18.8pp vs average,18.848528385081295
+Station Outlier (Early),Hutzot HaMifratz,Early departure +18.3pp vs average,18.311728801056653
+Station Outlier (Early),Kiryat Haim,Early departure +54.8pp vs average,54.794006766253034
+Station Outlier (Early),Kiryat Motzkin,Early departure +23.2pp vs average,23.224258066701466
+Station Outlier (Early),Lod Ganei Aviv,Early departure +8.0pp vs average,8.042708711904757
+Station Outlier (Early),Petah Tikva Kiryat Arie,Early departure +32.3pp vs average,32.30327594852132
+Station Outlier (Early),Ramla,Early departure +25.0pp vs average,25.044644695698878
+Station Outlier (Early),Yavne East,Early departure +17.1pp vs average,17.104201320810404

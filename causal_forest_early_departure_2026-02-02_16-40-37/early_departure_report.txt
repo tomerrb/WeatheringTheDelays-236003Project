@@ -1,0 +1,111 @@
+
+================================================================================
+CAUSAL FOREST ANALYSIS - EARLY DEPARTURES
+================================================================================
+Run Date: 2026-02-02 16:41:20
+
+This analysis examines which subpopulations experience different effects
+of weather conditions on EARLY TRAIN DEPARTURES (trains leaving before schedule).
+
+SUMMARY OF TREATMENTS
+=====================
+
+----------------------------------------------------------------------
+TREATMENT: High Temperature (> median)
+----------------------------------------------------------------------
+Threshold: 21.64
+Treatment Rate: 50.0%
+
+RESULT:
+- ATE: 6.5947
+- Interpretation: Treatment increases early departures 
+  by 6.59 percentage points on average.
+
+TOP STATIONS WITH POSITIVE EFFECT (more early departures):
+  - Merkavit HaMifratz: CATE = 26.101
+  - Yavne West: CATE = 19.003
+  - Mazkeret Batya: CATE = 18.968
+  - Yavne East: CATE = 18.742
+  - Lod Ganei Aviv: CATE = 18.640
+
+TOP STATIONS WITH NEGATIVE EFFECT (fewer early departures):
+  - Bat Yam Yoseftal: CATE = -18.346
+  - Bat Yam Komemiyut: CATE = -12.681
+  - Caesarea-Pardes Hanna: CATE = -8.421
+  - Holon Wolfson: CATE = -7.953
+  - Holon Junction: CATE = -6.628
+
+----------------------------------------------------------------------
+TREATMENT: High Precipitation (> median of rainy days)
+----------------------------------------------------------------------
+Threshold: 17.10
+Treatment Rate: 47.4%
+
+RESULT:
+- ATE: -4.6268
+- Interpretation: Treatment decreases early departures 
+  by 4.63 percentage points on average.
+
+TOP STATIONS WITH POSITIVE EFFECT (more early departures):
+  - Petah Tikva Kiryat Arie: CATE = 2.290
+  - Lehavim-Rahat: CATE = 2.023
+  - Netanya: CATE = 0.596
+  - Dimona: CATE = -0.553
+  - Jerusalem Yitzhak Navon: CATE = -0.738
+
+TOP STATIONS WITH NEGATIVE EFFECT (fewer early departures):
+  - Merkavit HaMifratz: CATE = -12.473
+  - Hutzot HaMifratz: CATE = -11.038
+  - Yavne West: CATE = -10.833
+  - Bat Yam Komemiyut: CATE = -10.495
+  - Haifa Center HaShmona: CATE = -10.296
+
+----------------------------------------------------------------------
+TREATMENT: High Wind Speed (> 75th percentile)
+----------------------------------------------------------------------
+Threshold: 32.00
+Treatment Rate: 24.7%
+
+RESULT:
+- ATE: -1.7773
+- Interpretation: Treatment decreases early departures 
+  by 1.78 percentage points on average.
+
+TOP STATIONS WITH POSITIVE EFFECT (more early departures):
+  - Caesarea-Pardes Hanna: CATE = 5.265
+  - Petah Tikva Kiryat Arie: CATE = 4.851
+  - Netivot: CATE = 2.623
+  - Ofakim: CATE = 2.591
+  - Binyamina: CATE = 2.408
+
+TOP STATIONS WITH NEGATIVE EFFECT (fewer early departures):
+  - Kiryat Haim: CATE = -17.807
+  - Hutzot HaMifratz: CATE = -13.261
+  - Merkavit HaMifratz: CATE = -10.833
+  - Paatei Modiin: CATE = -4.306
+  - Akko: CATE = -4.293
+
+----------------------------------------------------------------------
+TREATMENT: Bad Weather Conditions (rain/snow codes)
+----------------------------------------------------------------------
+Threshold: 3.00
+Treatment Rate: 76.4%
+
+RESULT:
+- ATE: -0.3004
+- Interpretation: Treatment decreases early departures 
+  by 0.30 percentage points on average.
+
+TOP STATIONS WITH POSITIVE EFFECT (more early departures):
+  - Kiryat Haim: CATE = 16.003
+  - Ahihud: CATE = 6.795
+  - Haifa Center HaShmona: CATE = 4.116
+  - Hutzot HaMifratz: CATE = 3.535
+  - Petah Tikva Sgula: CATE = 3.079
+
+TOP STATIONS WITH NEGATIVE EFFECT (fewer early departures):
+  - Yavne East: CATE = -7.220
+  - Lod Ganei Aviv: CATE = -4.923
+  - Netanya Sapir: CATE = -4.304
+  - Netivot: CATE = -3.927
+  - Tel Aviv HaShalom: CATE = -3.698
